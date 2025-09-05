@@ -1,4 +1,5 @@
 import MotionTransition from "./transition-component";
+import Link from "next/link";
 
 const Header = () => {
     return ( 
@@ -8,14 +9,14 @@ const Header = () => {
         >
             <header>
                 <div className="container mx-auto flex justify-center items-center">
-                    <a href="/">
+                    <Link href="/">
                         <h1 className="my-3 text-4xl font-bold text-center">
                             Portafolio{" "}
                             <span className="text-[#DAA520]">
                                 Amaro
                             </span>
                         </h1>
-                    </a>
+                    </Link>
                 </div>
             </header>
         </MotionTransition>

@@ -2,6 +2,7 @@
 import { itemsNavbar } from "@/data";
 import { usePathname } from "next/navigation";
 import MotionTransition from "./transition-component";
+import Link from "next/link";
 
 const Navbar = () => {
     const router = usePathname()
@@ -15,7 +16,7 @@ const Navbar = () => {
                      className={`px-3 py-2 transition duration-150 rounded-full 
                      cursor-pointer hover:bg-secundary ${router === item.link &&  'bg-secundary'}`}
                     >
-                        <a href={item.link}>{item.icon}</a>
+                        <Link href={item.link}>{item.icon}</Link>
                     </div>
                 ) )}
                 </div>

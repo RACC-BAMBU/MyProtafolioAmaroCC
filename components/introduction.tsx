@@ -2,6 +2,7 @@
 import Image from "next/image";
 import { TypeAnimation } from "react-type-animation";
 import CoverParticles from "./cover-particles";
+import Link from "next/link";
 
 const Introduction = () => {
     return ( 
@@ -50,18 +51,18 @@ const Introduction = () => {
 
                     {/* Botones */}
                     <div className="flex flex-wrap items-center justify-center gap-4 md:justify-start md:gap-8">
-                        <a 
+                        <Link
                             href="/projects" 
                             className="px-4 py-2 border-2 cursor-pointer text-sm sm:text-base w-fit rounded-xl hover:shadow-xl hover:shadow-white/50 transition-all"
                         >
                             Ver Proyectos
-                        </a>
-                        <a 
+                        </Link>
+                        <Link
                             href="/contact" 
                             className="px-4 py-2 border-2 cursor-pointer text-sm sm:text-base w-fit rounded-xl hover:shadow-xl hover:shadow-white/50 transition-all"
                         >
                             Contacta Conmigo
-                        </a>
+                        </Link>
                     </div>
                 </div>
             </div>

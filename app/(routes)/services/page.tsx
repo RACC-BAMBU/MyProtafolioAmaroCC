@@ -5,6 +5,7 @@ import TransitionPage from "@/components/trasition-page";
 import { CircleIcon } from "lucide-react";
 import Avatar from "@/components/avatar";
 import SliderServices from "@/components/slider-services";
+import Link from "next/link";
 
 
 const ServicesPage = () => {
@@ -31,13 +32,13 @@ const ServicesPage = () => {
                         Entre mis competencias destacan la creación de aplicaciones web y de escritorio, análisis y diseño de bases de datos, desarrollo de interfaces intuitivas, implementación de buenas prácticas de programación y trabajo colaborativo mediante metodologías ágiles. 
                         Mi objetivo es aplicar mis conocimientos para generar proyectos innovadores que resuelvan problemas reales y aporten valor en el ámbito tecnológico.
                      </p>
-                    <a href="/contacto">
+                    <Link href="/contacto">
                         <button className="px-3 py-2 mt-4 rounded-lg bg-yellow-600 hover:bg-yellow-700 text-white">
                             Contacta Conmigo
                         </button>
 
 
-                    </a>
+                    </Link>
 
                 </div>
             </div>
